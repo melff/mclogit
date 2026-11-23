@@ -1,5 +1,14 @@
 2026-01-05  Martin Elff <martin@elff.eu>
 
+	* pkg/vignettes/baseline-logit.Rmd: docs(vignettes): update baseline
+	logit model formula
+
+2026-01-05  Martin Elff <martin@elff.eu>
+
+	* pkg/inst/ChangeLog: chore: Update ChangeLog
+
+2026-01-05  Martin Elff <martin@elff.eu>
+
 	* pkg/vignettes/conditional-logit.Rmd: docs(vignettes): Update
 	conditional logit vignette Update package name from mclogi to mclogit. Remove unnecessary text
 	about personal research interest

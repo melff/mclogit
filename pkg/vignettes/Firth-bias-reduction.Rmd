@@ -108,11 +108,11 @@ For a multinomial baseline logit model for a two-category response,
 Ioannis Kosmidis' package *brglm* [@kosmidis:brglm]:
 
 ```{r, echo = TRUE}
+library(mclogit)
 if(require("brglm", quietly = TRUE)) {
-    suppressMessages(library(mclogit))
     data(lizards)
 
-  lizards.brglm <- brglm(cbind(grahami, opalinus) ~ height + diameter +
+    lizards.brglm <- brglm(cbind(grahami, opalinus) ~ height + diameter +
                          light + time, family = binomial(logit), data=lizards,
                          method = "brglm.fit")
 
