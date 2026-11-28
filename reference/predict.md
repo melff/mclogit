@@ -137,10 +137,10 @@ data(electors)
 #> 
 #> Iteration 1 - deviance = 1070.463 - criterion = 0.1596265
 #> Iteration 2 - deviance = 965.7808 - criterion = 0.0253941
-#> Iteration 3 - deviance = 949.163 - criterion = 0.005112971
-#> Iteration 4 - deviance = 947.9638 - criterion = 0.0002016052
-#> Iteration 5 - deviance = 947.8468 - criterion = 2.470042e-07
-#> Iteration 6 - deviance = 947.8431 - criterion = 4.402857e-13
+#> Iteration 3 - deviance = 949.163 - criterion = 0.005112972
+#> Iteration 4 - deviance = 947.9638 - criterion = 0.0002016053
+#> Iteration 5 - deviance = 947.8468 - criterion = 2.470044e-07
+#> Iteration 6 - deviance = 947.8431 - criterion = 4.405134e-13
 #> converged
 #> mclogit(formula = cbind(Freq, interaction(time, class)) ~ econ.left/class + 
 #>     welfare/class + auth/class, data = within(electors, party.time <- interaction(party, 

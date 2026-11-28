@@ -127,10 +127,10 @@ summary(mclogit(
 #> 
 #> Iteration 1 - deviance = 1071.031 - criterion = 0.1597241
 #> Iteration 2 - deviance = 965.6196 - criterion = 0.02540274
-#> Iteration 3 - deviance = 948.8356 - criterion = 0.005154655
-#> Iteration 4 - deviance = 947.6262 - criterion = 0.0002054859
-#> Iteration 5 - deviance = 947.5081 - criterion = 2.557557e-07
-#> Iteration 6 - deviance = 947.5042 - criterion = 4.666473e-13
+#> Iteration 3 - deviance = 948.8356 - criterion = 0.005154656
+#> Iteration 4 - deviance = 947.6262 - criterion = 0.000205486
+#> Iteration 5 - deviance = 947.5081 - criterion = 2.557134e-07
+#> Iteration 6 - deviance = 947.5042 - criterion = 5.256386e-13
 #> converged
 #> 
 #> Call:

@@ -76,7 +76,7 @@ house.mblogit.agg <- mblogit(Sat ~ Infl + Type + Cont,
 #> Iteration 1 - deviance = 38.84842 - criterion = 0.992521
 #> Iteration 2 - deviance = 38.66222 - criterion = 0.004803721
 #> Iteration 3 - deviance = 38.6622 - criterion = 3.782555e-07
-#> Iteration 4 - deviance = 38.6622 - criterion = 4.399395e-15
+#> Iteration 4 - deviance = 38.6622 - criterion = 4.766011e-15
 #> converged
 # Now the estimated dispersion parameter is no longer larger than 20,
 # but just bit over 1.0.
@@ -165,7 +165,7 @@ house.mblogit.odsp <- mblogit(Sat ~ Infl + Type + Cont,
 #> Iteration 1 - deviance = 38.84842 - criterion = 0.992521
 #> Iteration 2 - deviance = 38.66222 - criterion = 0.004803721
 #> Iteration 3 - deviance = 38.6622 - criterion = 3.782555e-07
-#> Iteration 4 - deviance = 38.6622 - criterion = 4.399395e-15
+#> Iteration 4 - deviance = 38.6622 - criterion = 4.766011e-15
 #> converged
 summary(house.mblogit.odsp)
 #> 
@@ -210,11 +210,11 @@ house.mblogit.o.00 <- mblogit(Sat ~ Infl,
                               data = housing, 
                               dispersion = TRUE)
 #> 
-#> Iteration 1 - deviance = 2.084983e-10 - criterion = 0.01687143
-#> Iteration 2 - deviance = -3.863576e-14 - criterion = 2.08537e-09
+#> Iteration 1 - deviance = 2.083376e-10 - criterion = 0.01687143
+#> Iteration 2 - deviance = 8.393286e-14 - criterion = 2.082536e-09
 #> converged
 deviance(house.mblogit.o.00)
-#> [1] -3.863576e-14
+#> [1] 8.393286e-14
 dispersion(house.mblogit.o.00)
 #> [1] Inf
 # The deviance is (almost) zero, because aggregation leads to a two-way
@@ -231,7 +231,7 @@ house.mblogit.o.0 <- mblogit(Sat ~ Infl,
 #> Iteration 1 - deviance = 111.578 - criterion = 0.9973916
 #> Iteration 2 - deviance = 111.0847 - criterion = 0.004437062
 #> Iteration 3 - deviance = 111.0846 - criterion = 5.432493e-07
-#> Iteration 4 - deviance = 111.0846 - criterion = 6.262845e-15
+#> Iteration 4 - deviance = 111.0846 - criterion = 6.135032e-15
 #> converged
 deviance(house.mblogit.o.0)
 #> [1] 111.0846
@@ -257,7 +257,7 @@ house.mblogit.0 <- mblogit(Sat ~ Infl,
 #> Iteration 1 - deviance = 3557.711 - criterion = 0.9621399
 #> Iteration 2 - deviance = 3542.511 - criterion = 0.004290705
 #> Iteration 3 - deviance = 3542.506 - criterion = 1.326243e-06
-#> Iteration 4 - deviance = 3542.506 - criterion = 6.940706e-13
+#> Iteration 4 - deviance = 3542.506 - criterion = 6.94199e-13
 #> converged
 anova(house.mblogit.0,
       house.mblogit)
@@ -280,7 +280,7 @@ house.mblogit.wide <- mblogit(cbind(Low,Medium,High) ~ Infl + Type + Cont,
 #> Iteration 1 - deviance = 38.84842 - criterion = 0.992521
 #> Iteration 2 - deviance = 38.66222 - criterion = 0.004803721
 #> Iteration 3 - deviance = 38.6622 - criterion = 3.782555e-07
-#> Iteration 4 - deviance = 38.6622 - criterion = 4.399395e-15
+#> Iteration 4 - deviance = 38.6622 - criterion = 4.766011e-15
 #> converged
 summary(house.mblogit.wide)
 #> 
@@ -323,7 +323,7 @@ house.mblogit.wide.0 <- mblogit(cbind(Low,Medium,High) ~ Infl,
 #> Iteration 1 - deviance = 111.578 - criterion = 0.9973916
 #> Iteration 2 - deviance = 111.0847 - criterion = 0.004437062
 #> Iteration 3 - deviance = 111.0846 - criterion = 5.432493e-07
-#> Iteration 4 - deviance = 111.0846 - criterion = 6.262845e-15
+#> Iteration 4 - deviance = 111.0846 - criterion = 6.135032e-15
 #> converged
 summary(house.mblogit.wide.0)
 #> 
