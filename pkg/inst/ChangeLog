@@ -1,3 +1,13 @@
+2026-11-28  Martin Elff <martin@elff.eu>
+
+	* : commit d832c45b2ea4e00b69226be0459f9a6041cdf365 Author: Martin
+	Elff <martin@elff.eu> Date:   Mon Nov 23 21:50:34 2026 +0100
+
+2026-11-04  Aki Vehtari <Aki.Vehtari@aalto.fi>
+
+	* pkg/R/blockMatrices.R: fix(blockMatrices): multiply the block
+	offset by the block size in sum_blockDiag()
+
 2026-01-05  Martin Elff <martin@elff.eu>
 
 	* pkg/vignettes/baseline-logit.Rmd: docs(vignettes): update baseline

@@ -1,8 +1,8 @@
 Package: mclogit
 Type: Package
 Title: Multinomial Logit Models for Categorical Responses and Discrete Choices
-Version: 0.9.17.2
-Date: 2026-11-23
+Version: 0.9.17.3
+Date: 2026-11-28
 Authors@R: person(given = "Martin",
                     family = "Elff",
                     role = c("aut", "cre"),
