@@ -262,14 +262,14 @@ in Generalized Linear Mixed Models.” *Journal of the American
 Statistical Association* 88 (421): 9–25.
 
 Harville, David A. 1997. *Matrix Algebra from a Statistician’s
-Perspective*. New York: Springer.
+Perspective*. Springer.
 
 Pinheiro, José C., and Douglas M. Bates. 2000. *Mixed-Effects Models in
-s and s-PLUS*. New York: Springer. <https://doi.org/10.1007/b98882>.
+s and s-PLUS*. Springer. <https://doi.org/10.1007/b98882>.
 
 Solomon, P. J., and D. R. Cox. 1992. “Nonlinear Component of Variance
 Models.” *Biometrika* 79 (1): 1–11.
 <https://doi.org/10.1093/biomet/79.1.1>.
 
 Venables, W. N., and B. D. Ripley. 2002. *Modern Applied Statistics with
-s*. Fourth. New York: Springer. <https://www.stats.ox.ac.uk/pub/MASS4/>.
+s*. Fourth. Springer. <https://www.stats.ox.ac.uk/pub/MASS4/>.

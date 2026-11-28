@@ -44,8 +44,7 @@ the baseline category.
 
 ## References
 
-Agresti, Alan. 2002. *Categorical Data Analysis*. Second. New York:
-Wiley.
+Agresti, Alan. 2002. *Categorical Data Analysis*. Second. Wiley.
 
 Venables, W. N., and B. D. Ripley. 2002. *Modern Applied Statistics with
-s*. Fourth. New York: Springer. <https://www.stats.ox.ac.uk/pub/MASS4/>.
+s*. Fourth. Springer. <https://www.stats.ox.ac.uk/pub/MASS4/>.

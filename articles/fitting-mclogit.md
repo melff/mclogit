@@ -135,13 +135,12 @@ constructe as follows:
 ## References
 
 McCullagh, P., and J. A. Nelder. 1989. *Generalized Linear Models*.
-Monographs on Statistics & Applied Probability. Boca Raton et al.:
-Chapman & Hall/CRC.
+Monographs on Statistics & Applied Probability. Chapman & Hall/CRC.
 
 Nelder, J. A., and R. W. M. Wedderburn. 1972. “Generalized Linear
 Models.” *Journal of the Royal Statistical Society. Series A (General)*
 135 (3): 370–84. <https://doi.org/10.2307/2344614>.
 
 R Core Team. 2023. *R: A Language and Environment for Statistical
-Computing*. Vienna, Austria: R Foundation for Statistical Computing.
+Computing*. R Foundation for Statistical Computing.
 <https://www.R-project.org/>.

@@ -84,7 +84,7 @@ library(MASS)
 #> Iteration 1 - deviance = 38.84842 - criterion = 0.992521
 #> Iteration 2 - deviance = 38.66222 - criterion = 0.004803721
 #> Iteration 3 - deviance = 38.6622 - criterion = 3.782555e-07
-#> Iteration 4 - deviance = 38.6622 - criterion = 3.666163e-15
+#> Iteration 4 - deviance = 38.6622 - criterion = 4.399395e-15
 #> converged
 #> 
 #> Call: mblogit(formula = Sat ~ Infl + Type + Cont, data = housing, weights = Freq, 
@@ -148,7 +148,7 @@ head(housing.mat)
 #> Iteration 1 - deviance = 38.84842 - criterion = 0.992521
 #> Iteration 2 - deviance = 38.66222 - criterion = 0.004803721
 #> Iteration 3 - deviance = 38.6622 - criterion = 3.782555e-07
-#> Iteration 4 - deviance = 38.6622 - criterion = 3.666163e-15
+#> Iteration 4 - deviance = 38.6622 - criterion = 4.399395e-15
 #> converged
 #> 
 #> Call: mblogit(formula = cbind(Low, Medium, High) ~ Infl + Type + Cont, 
@@ -177,7 +177,7 @@ str(sm)
 #>  $ sim_5: int 
 #>  $ sim_6: int 
 #>  $ sim_7: int 
-#>  - attr(*, "seed")= int [1:626] 10403 207 1980538363 -125047968 -820381145 -1073960099 -33499050 1164085917 1218464490 -1045685882 ...
+#>  - attr(*, "seed")= int [1:626] 10403 205 1980538363 -125047968 -820381145 -1073960099 -33499050 1164085917 1218464490 -1045685882 ...
 str(sml)
 #> 'data.frame':    1681 obs. of  7 variables:
 #>  $ sim_1: Factor w/ 3 levels "Low","Medium",..: 2 3 3 3 3 1 3 1 1 1 ...

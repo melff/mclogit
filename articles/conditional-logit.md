@@ -40,4 +40,4 @@ estimated using the function
 
 McFadden, Daniel. 1974. “Conditional Logit Analysis of Qualitative
 Choice Behaviour.” In *Frontiers in Econometrics*, edited by Paul
-Zarembka, 105–42. New York: Academic Press.
+Zarembka. Academic Press.

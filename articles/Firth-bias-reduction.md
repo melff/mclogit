@@ -58,11 +58,18 @@ For a multinomial baseline logit model for a two-category response,
 Kosmidis’ package *brglm* (Kosmidis 2025a):
 
 ``` r
+
+library(mclogit)
+```
+
+    ## Loading required package: Matrix
+
+``` r
+
 if(require("brglm", quietly = TRUE)) {
-    suppressMessages(library(mclogit))
     data(lizards)
 
-  lizards.brglm <- brglm(cbind(grahami, opalinus) ~ height + diameter +
+    lizards.brglm <- brglm(cbind(grahami, opalinus) ~ height + diameter +
                          light + time, family = binomial(logit), data=lizards,
                          method = "brglm.fit")
 
@@ -106,7 +113,7 @@ if(require("brglm", quietly = TRUE)) {
     ## Iteration 2 - deviance = 14.24815 - criterion = 0.01320475
     ## Iteration 3 - deviance = 14.24623 - criterion = 0.0001332939
     ## Iteration 4 - deviance = 14.24623 - criterion = 9.080537e-08
-    ## Iteration 5 - deviance = 14.24623 - criterion = 2.278489e-10
+    ## Iteration 5 - deviance = 14.24623 - criterion = 2.278498e-10
     ## converged
     ## 
     ## Call:
@@ -135,6 +142,7 @@ Ioannis Kosmidis’ package *brglm2* (Kosmidis 2025b) (called with
 `type = "AS_mean"`):
 
 ``` r
+
 library(MASS) #For the housing data
 print(house.mblogit <- mblogit(Sat ~ Infl + Type + Cont, weights = Freq,
                           data = housing,
@@ -165,6 +173,7 @@ print(house.mblogit <- mblogit(Sat ~ Infl + Type + Cont, weights = Freq,
     ## Residual Deviance: 3470
 
 ``` r
+
 if(require("brglm2", quietly = TRUE)){
     print(brmultinom(Sat ~ Infl + Type + Cont, weights = Freq,
                    data = housing, ref = 1,
@@ -200,5 +209,5 @@ Firth, David. 1993. “Bias Reduction of Maximum Likelihood Estimates.”
 Kosmidis, Ioannis. 2025a. *brglm: Bias Reduction in Binary-Response
 Generalized Linear Models*. <https://cran.r-project.org/package=brglm>.
 
-———. 2025b. *brglm2: Bias Reduction in Generalized Linear Models*.
-<https://CRAN.R-project.org/package=brglm2>.
+Kosmidis, Ioannis. 2025b. *brglm2: Bias Reduction in Generalized Linear
+Models*. <https://CRAN.R-project.org/package=brglm2>.

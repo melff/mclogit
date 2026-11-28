@@ -8,16 +8,16 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/melff/mclogit/blob/0.9.17.1/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/melff/mclogit/blob/main/DESCRIPTION)
 
 Elff M (2026). *mclogit: Multinomial Logit Models for Categorical
-Responses and Discrete Choices*. R package version 0.9.17.1,
+Responses and Discrete Choices*. R package version 0.9.17.2,
 <http://melff.github.io/mclogit/>.
 
     @Manual{,
       title = {mclogit: Multinomial Logit Models for Categorical Responses and Discrete Choices},
       author = {Martin Elff},
       year = {2026},
-      note = {R package version 0.9.17.1},
+      note = {R package version 0.9.17.2},
       url = {http://melff.github.io/mclogit/},
     }
